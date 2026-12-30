@@ -26,3 +26,9 @@ Create a dedicated Neon project and use its direct SSL URL for migrations. Impor
 ## Contact inbox
 
 BETTER_AUTH_URL is the canonical website origin for request validation. The portfolio has no login and requires no Better Auth secret. Open the Message table in the Neon console or run `npx prisma studio` locally against your database. Only database operators have inbox access. Messages are saved without email forwarding. Remove old messages once dealt with. The limit is five POST attempts per minute per Vercel client IP. Run contact tests on a fresh minute.
+
+## Project evidence
+
+- [Daymark](https://harshnetawat-portfolio.vercel.app/projects/task-manager), [Stillroom](https://harshnetawat-portfolio.vercel.app/projects/mini-store) and [Margin](https://harshnetawat-portfolio.vercel.app/projects/blog-cms) each include a request diagram, screenshots and a link to the permission tests. Choose **Try demo** on the app to get private sample data.
+- [BookNow seat simulator](app/Booking.tsx) illustrates a seat conflict using browser state. It does not run the original Express/MySQL backend or sell tickets.
+- [Customer segmentation notebook](public/customer-segmentation.ipynb) includes a reproducible chart from the aggregate results of 4,338 customers. The first code cell uses pandas and matplotlib. Customer IDs and raw transactions are excluded.

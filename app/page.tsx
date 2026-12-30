@@ -109,7 +109,7 @@ export default function Home() {
               <p className="tools">{stack}</p>
               <Links p={p} />
               <a
-                aria-label={"Read the " + p.name + " case study"}
+                aria-label={"Read case study for " + p.name}
                 className="case"
                 href={"/projects/" + p.slug}
               >
@@ -153,6 +153,10 @@ export default function Home() {
             Hack Arena finalist at CodeX 3.0 with Team Syntax Error, PIET
             Haryana, October 2026. We competed in the Open Innovation track
             (PS10).
+          </p>
+          <p>
+            At Void Hacks 8.0, I led a four-person team that submitted a
+            proposal to use AI to analyze cyber fraud.
           </p>
           <p>I also took part in Global Game Jam 2026 in Indore.</p>
           <h3>Skills</h3>
