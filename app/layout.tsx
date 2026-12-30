@@ -1,7 +1,7 @@
 import "./style.css";
 import { Theme } from "./Controls";
 export const metadata = {
-  title: "Harsh Netawat | Software developer",
+  title: "Harsh Netawat | Full-stack developer · Class of 2028",
   description:
     "Third-year B.Tech student seeking software development internships and junior roles. Explore full-stack projects and Python work.",
 };

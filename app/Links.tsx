@@ -8,7 +8,7 @@ export function Links({ p }: { p: Project }) {
   return (
     <div className="actions">
       {url ? (
-        <a className="btn" href={url}>
+        <a aria-label={p.name + " live demo"} className="btn" href={url}>
           {url.includes("localhost") ? "Local demo" : "Live demo"} ↗
         </a>
       ) : (
@@ -16,6 +16,7 @@ export function Links({ p }: { p: Project }) {
       )}
       <a
         className="line"
+        aria-label={p.name + " on GitHub"}
         href={p.repo || "https://github.com/harshnetawat/" + p.slug}
       >
         GitHub ↗

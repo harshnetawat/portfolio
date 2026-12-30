@@ -1,3 +1,5 @@
+import { Booking } from "./Booking";
+import { Segmentation } from "./Segmentation";
 import { projects, stack } from "../lib/projects";
 import { Links } from "./Links";
 import { Contact } from "./Controls";
@@ -33,7 +35,7 @@ export default function Home() {
         <div>
           <small>
             <i />
-            Software developer
+            Full-stack developer · Seeking internships · Class of 2028
           </small>
           <h1>
             Harsh
@@ -45,9 +47,12 @@ export default function Home() {
             exploring data with Python. I’m looking for an internship or junior
             developer role.
           </p>
-          <div className="actions">
+          <div className="actions heroLinks">
             <a className="btn" href="#projects">
               View Projects ↓
+            </a>
+            <a className="resume" href="/Harsh-Netawat.pdf" download>
+              Résumé ↓
             </a>
             <a className="line" href="#contact">
               Contact Me ↗
@@ -59,6 +64,31 @@ export default function Home() {
       <section id="projects">
         <small>01 / Selected work</small>
         <h2>Projects</h2>
+        <article className="work bookingWork" id="booknow">
+          <Booking />
+          <div>
+            <small>Ticket booking</small>
+            <h3>BookNow</h3>
+            <p>
+              What happens when two people choose the same seat? I used MySQL
+              transactions to protect seat reservations during checkout and JWT
+              authentication to secure the Express API.
+            </p>
+            <p className="tools">
+              React · TypeScript · Node.js · Express · MySQL
+            </p>
+            <p className="tools">
+              Try the browser simulation to explore a booking conflict. It runs
+              locally and never creates a real reservation.
+            </p>
+            <a
+              className="line"
+              href="https://github.com/harshnetawat/portfolio/blob/main/app/Booking.tsx"
+            >
+              Simulation code on GitHub ↗
+            </a>
+          </div>
+        </article>
         {projects.map((p) => (
           <article className="work" key={p.slug}>
             <a href={"/projects/" + p.slug}>
@@ -78,12 +108,17 @@ export default function Home() {
               </p>
               <p className="tools">{stack}</p>
               <Links p={p} />
-              <a className="case" href={"/projects/" + p.slug}>
+              <a
+                aria-label={"Read the " + p.name + " case study"}
+                className="case"
+                href={"/projects/" + p.slug}
+              >
                 Read case study →
               </a>
             </div>
           </article>
         ))}
+        <Segmentation />
       </section>
       <section className="split" id="about">
         <div>
@@ -99,18 +134,6 @@ export default function Home() {
             task to a public blog post. I also use Python to explore patterns in
             data.
           </p>
-          <h3>Experience</h3>
-          <p>
-            For BookNow, I built a ticket booking flow with React, Express and
-            MySQL. I used database transactions to protect seat reservations
-            during checkout.
-          </p>
-          <p>
-            {" "}
-            In a customer segmentation notebook, I grouped purchases by recency,
-            frequency and spending, then used K-means to explore four customer
-            groups.
-          </p>
           <h3>Education</h3>
           <p>
             B.Tech in Information Technology · Third year
@@ -119,17 +142,28 @@ export default function Home() {
             <br />
             Expected June 2028 · CGPA 7.36
           </p>
+          <h3>Project experience</h3>
+          <p>
+            I built web interfaces and server APIs for ticket booking, personal
+            tasks, shopping and publishing. My Python work includes analyzing
+            retail purchases with K-means.
+          </p>
           <h3>Hackathons</h3>
           <p>
             Hack Arena finalist at CodeX 3.0 with Team Syntax Error, PIET
-            Haryana, October 2026. I also took part in Global Game Jam 2026 in
-            Indore.
+            Haryana, October 2026. We competed in the Open Innovation track
+            (PS10).
           </p>
-          <h3>Skills used in projects</h3>
-          <p>
-            TypeScript, React, Next.js, Tailwind CSS, PostgreSQL, Prisma, Git,
-            Python, C++, SQL, pandas and scikit-learn.
-          </p>
+          <p>I also took part in Global Game Jam 2026 in Indore.</p>
+          <h3>Skills</h3>
+          <dl className="skills">
+            <dt>Languages</dt>
+            <dd>TypeScript, JavaScript, Python, C++, SQL</dd>
+            <dt>Web</dt>
+            <dd>React, Next.js, Express, Tailwind CSS</dd>
+            <dt>Data and tools</dt>
+            <dd>PostgreSQL, MySQL, Prisma, pandas, scikit-learn, Git</dd>
+          </dl>
         </div>
       </section>
       <section id="contact" className="split">
