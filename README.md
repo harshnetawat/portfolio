@@ -2,7 +2,7 @@
 
 Developer portfolio with three interactive demos, architecture notes, a résumé download, theme switch and a database-backed contact form.
 
-[Local preview](http://localhost:3004) · Public deployment pending verification
+[Local preview](http://localhost:3004) · [Live site](https://harshnetawat-portfolio.vercel.app)
 
 ![Desktop view](screenshots/1440.png)
 
@@ -26,4 +26,3 @@ Create a dedicated Neon project and use its direct SSL URL for migrations. Impor
 ## Contact inbox
 
 BETTER_AUTH_URL is the canonical website origin for request validation. The portfolio has no login and requires no Better Auth secret. Open the Message table in the Neon console or run `npx prisma studio` locally against your database. Only database operators have inbox access. Messages are saved without email forwarding. Remove old messages once dealt with. The limit is five POST attempts per minute per Vercel client IP. Run contact tests on a fresh minute.
-
